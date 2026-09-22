@@ -343,7 +343,7 @@
 
 <details>
 <summary>🔗 コンビネーション役職</summary>
-#### TOH-P子の役職
+#### TOH-Pkoの役職
 
 - [加虐者と被虐者](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E5%8A%A0%E8%99%90%E8%80%85%E3%81%A8%E8%A2%AB%E8%99%90%E8%80%85)
 - [ポーカーフェイス](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%83%9D%E3%83%BC%E3%82%AB%E3%83%BC%E3%83%95%E3%82%A7%E3%82%A4%E3%82%B9)
