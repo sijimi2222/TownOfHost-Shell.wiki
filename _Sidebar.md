@@ -109,7 +109,7 @@
 <summary>🔴 マッドメイト系役職</summary>
 
 ### ✨ TownOfHost-Shellで追加された役職
-- [清掃員] (制作予定)
+- [清掃員](https://github.com/sijimi2222/TownOfHost-Shell/wiki/清掃員) (制作予定)
 
 #### TOH-hmで追加された役職
 
