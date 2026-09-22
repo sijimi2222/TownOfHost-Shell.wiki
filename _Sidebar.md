@@ -108,6 +108,10 @@
 <details>
 <summary>🔴 マッドメイト系役職</summary>
 
+### ✨ TownOfHost-Shellで追加された役職
+- [清掃員]
+()
+
 #### TOH-hmで追加された役職
 
 - [マッドカイザー](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%83%9E%E3%83%83%E3%83%89%E3%82%AB%E3%82%A4%E3%82%B6%E3%83%BC)
