@@ -392,7 +392,7 @@
 
 ### ✨ TownOfHost-Shellで追加された属性
 
-- [トゥギャザー]
+- [トゥギャザー](https://github.com/sijimi2222/TownOfHost-Shell/wiki/トゥギャザー) (制作予定)
 
 #### TOH-hmで追加された属性
 
