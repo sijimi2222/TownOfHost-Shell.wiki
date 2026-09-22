@@ -387,7 +387,13 @@
 </details>
 
 <details>
-<summary>🟡 属性</summary>
+<summary>
+🟡 属性</summary>
+
+### ✨ TownOfHost-Shellで追加された属性
+
+- [トゥギャザー]
+
 #### TOH-hmで追加された属性
 
 - [サレンダー](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%82%B5%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC)
