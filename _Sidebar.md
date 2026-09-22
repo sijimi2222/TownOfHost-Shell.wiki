@@ -154,96 +154,101 @@
 ### ✨ TownOfHost-Shellで追加された役職
 - [レテ](レテ)
 
-TOH-hmで追加された役職
-[レジェンドスター](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%83%AC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%89%E3%82%B9%E3%82%BF%E3%83%BC)
-[ノーチラス](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%83%8E%E3%83%BC%E3%83%81%E3%83%A9%E3%82%B9)
-[大統領](https://github.com/rar006/TownOfHost-hamo/wiki/%E5%A4%A7%E7%B5%B1%E9%A0%98)
-[アルカナ](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%82%A2%E3%83%AB%E3%82%AB%E3%83%8A)
-守護者
-アステル
-タイプライター
-リバーサル
+**TOH-hmで追加された役職**
 
-TOH-Pkoで仕様が変更された役職
-[シェリフ(Pko)](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%82%B7%E3%82%A7%E3%83%AA%E3%83%95(Pko))
-[パン屋(Pko)](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%83%91%E3%83%B3%E5%B1%8B(Pko))
-毒入りパン屋
-[トイレファン(Pko)](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%83%88%E3%82%A4%E3%83%AC%E3%83%95%E3%82%A1%E3%83%B3(Pko))
+- [レジェンドスター](https://github.com/rar006/TownOfHost-hamo/wiki/レジェンドスター)
+- ノーチラス
+- 大統領
+- アルカナ
+- 守護者
+- アステル
+- タイプライター
+- リバーサル
 
-TOH-Pkoの役職
-[ナイスイレイサー](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%83%8A%E3%82%A4%E3%82%B9%E3%82%A4%E3%83%AC%E3%82%A4%E3%82%B5%E3%83%BC)
-[ナイスゲッサー](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%83%8A%E3%82%A4%E3%82%B9%E3%82%B2%E3%83%83%E3%82%B5%E3%83%BC)
-[ナイス猫又](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%83%8A%E3%82%A4%E3%82%B9%E7%8C%AB%E5%8F%88)
-[ナイストラッパー](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%83%8A%E3%82%A4%E3%82%B9%E3%83%88%E3%83%A9%E3%83%83%E3%83%91%E3%83%BC)
-[ナイスリンカー](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%83%8A%E3%82%A4%E3%82%B9%E3%83%AA%E3%83%B3%E3%82%AB%E3%83%BC)
-[ナイステレポーター](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%83%8A%E3%82%A4%E3%82%B9%E3%83%86%E3%83%AC%E3%83%9D%E3%83%BC%E3%82%BF%E3%83%BC)
-[ナイスワーカホリック](https://github.com/satokazoku/TownOfHostPko/wiki/%E3%83%8A%E3%82%A4%E3%82%B9%E3%83%AF%E3%83%BC%E3%82%AB%E3%83%9B%E3%83%AA%E3%83%83%E3%82%AF)
-[魔法少女](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E9%AD%94%E6%B3%95%E5%B0%91%E5%A5%B3)
-[村長](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E6%9D%91%E9%95%B7)
-[あやしい占い師](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%81%82%E3%82%84%E3%81%97%E3%81%84%E5%8D%A0%E3%81%84%E5%B8%AB)
-[霊媒師](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E9%9C%8A%E5%AA%92%E5%B8%AB)
-[ジェイラー](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%82%B8%E3%82%A7%E3%82%A4%E3%83%A9%E3%83%BC)
-[ニムロッド](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%83%8B%E3%83%A0%E3%83%AD%E3%83%83%E3%83%89)
-[ワルキューレ](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%83%AF%E3%83%AB%E3%82%AD%E3%83%A5%E3%83%BC%E3%83%AC)
-[さつまといも](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%81%95%E3%81%A4%E3%81%BE%E3%81%A8%E3%81%84%E3%82%82)
-[賢者](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E8%B3%A2%E8%80%85)
-[子方](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E5%AD%90%E6%96%B9)
-[ラビット](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%83%A9%E3%83%93%E3%83%83%E3%83%88)
-[サンタ](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%82%B5%E3%83%B3%E3%82%BF)
-[ムービング](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%83%A0%E3%83%BC%E3%83%93%E3%83%B3%E3%82%B0)
-[プクプク](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%83%97%E3%82%AF%E3%83%97%E3%82%AF)
-[ヒッチハイカー](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%83%92%E3%83%83%E3%83%81%E3%83%8F%E3%82%A4%E3%82%AB%E3%83%BC)
-Among Usバニラ・TOH・TOHKの役職
+**TOH-Pkoで仕様が変更された役職**
 
-※リンク先はTOH-KのWikiです
-[オールラウンダー](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%AA%E3%83%BC%E3%83%AB%E3%83%A9%E3%82%A6%E3%83%B3%E3%83%80%E3%83%BC)
-[ナイスアドナー](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%8A%E3%82%A4%E3%82%B9%E3%82%A2%E3%83%89%E3%83%8A%E3%83%BC)
-[ナイスロガー](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%8A%E3%82%A4%E3%82%B9%E3%83%AD%E3%82%AC%E3%83%BC)
-[フォーチュナー](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%95%E3%82%A9%E3%83%BC%E3%83%81%E3%83%A5%E3%83%8A%E3%83%BC)
-[シェリフ](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%B7%E3%82%A7%E3%83%AA%E3%83%95)
-[ミーティングシェリフ](https://github.com/KYMario/TownOfHostK/wiki/%E3%83%9F%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B7%E3%82%A7%E3%83%AA%E383%95)
-[狼少年](https://github.com/KYMario/TownOfHost-K/wiki/%E7%8B%BC%E5%B0%91%E5%B9%B4)
-[占い師](https://github.com/KYMario/TownOfHost-K/wiki/%E5%8D%A0%E3%81%84%E5%B8%AB)
-[ぽんこつ占い師](https://github.com/KYMario/TownOfHost-K/wiki/%E3%81%BD%E3%82%93%E3%81%93%E3%81%A4%E5%8D%A0%E3%81%84%E5%B8%AB)
-[かけだし占い師](https://github.com/KYMario/TownOfHost-K/wiki/%E3%81%8B%E3%81%91%E3%81%A0%E3%81%97%E5%8D%A0%E3%81%84%E5%B8%AB)
-[メイヤー](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%A1%E3%82%A4%E3%83%A4%E3%83%BC)
-[巫女](https://github.com/KYMario/TownOfHost-K/wiki/%E5%B7%AB%E5%A5%B3)
-[捜査官](https://github.com/KYMario/TownOfHost-K/wiki/%E6%8D%9C%E6%9F%BB%E5%AE%98)
-[ディクテーター](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%87%E3%82%A3%E3%82%AF%E3%83%86%E3%83%BC%E3%82%BF%E3%83%BC)
-[ホワイトハッカー](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%9B%E3%83%AF%E3%82%A4%E3%83%88%E3%83%8F%E3%83%83%E3%82%AB%E3%83%BC)
-[天秤](https://github.com/KYMario/TownOfHost-K/wiki/%E5%A4%A9%E7%A7%A4)
-[観察者](https://github.com/KYMario/TownOfHost-K/wiki/%E8%A6%B3%E5%AF%9F%E8%80%85)
-[アナライザー](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%A2%E3%83%8A%E3%83%A9%E3%82%A4%E3%82%B6%E3%83%BC)
-[ウルトラスター](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%A6%E3%83%AB%E3%83%88%E3%83%A9%E3%82%B9%E3%82%BF%E3%83%BC)
-[タスクスター](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%BF%E3%82%B9%E3%82%AF%E3%82%B9%E3%82%BF%E3%83%BC)
-[パン屋](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%91%E3%83%B3%E5%B1%8B)
-[エクスプレス](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%A8%E3%82%AF%E3%82%B9%E3%83%97%E3%83%AC%E3%82%B9)
-[ストルナー](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%B9%E3%83%88%E3%83%AB%E3%83%8A%E3%83%BC)
-[ベイト](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%99%E3%82%A4%E3%83%88)
-[インセンダー](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%A4%E3%83%B3%E3%82%BB%E3%83%B3%E3%83%80%E3%83%BC)
-[ギャスプ](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%AE%E3%83%A3%E3%82%B9%E3%83%97)
-[ガードマスター](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%AC%E3%83%BC%E3%83%89%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC)
-[君臨者](https://github.com/KYMario/TownOfHost-K/wiki/%E5%90%9B%E8%87%A8%E8%80%85)
-[トラッパー](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%88%E3%83%A9%E3%83%83%E3%83%91%E3%83%BC)
-[スニッチ](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%B9%E3%83%8B%E3%83%83%E3%83%81)
-[ドクター](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%89%E3%82%AF%E3%82%BF%E3%83%BC)
-[シーア](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%B7%E3%83%BC%E3%82%A2)
-[サイキック](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%B5%E3%82%A4%E3%82%AD%E3%83%83%E3%82%AF)
-[ライター](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%A9%E3%82%A4%E3%82%BF%E3%83%BC)
-[スピードブースター](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%B9%E3%83%94%E3%83%BC%E3%83%89%E3%83%96%E3%83%BC%E3%82%B9%E3%82%BF%E3%83%BC)
-[タイムマネージャー](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%9E%E3%83%8D%E3%83%BC%E3%82%B8%E3%83%A3%E3%83%BC
-[エフィシェンシー](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%A8%E3%83%95%E3%82%A3%E3%82%B7%E3%82%A7%E3%83%B3%E3%82%B7%E3%83%BC)
-[サボタージュマスター](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%B5%E3%83%9C%E3%82%BF%E3%83%BC%E3%82%B8%E3%83%A5%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC
-[キャンドルライター](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%89%E3%83%AB%E3%83%A9%E3%82%A4%E3%82%BF%E3%83%BC)
-[雪だるま](https://github.com/KYMario/TownOfHost-K/wiki/%E9%9B%AA%E3%81%A0%E3%82%8B%E3%81%BE)
-[ウォーカー](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%AB%E3%83%BC)
-[カムバッカー](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%AB%E3%83%A0%E3%83%90%E3%83%83%E3%82%AB%E3%83%BC)
-[アンドロイド](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%A2%E3%83%B3%E3%83%89%E3%83%AD%E3%82%A4%E3%83%89)
-[スタッフ](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%B9%E3%82%BF%E3%83%83%E3%83%95)
-[トイレファン](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%88%E3%82%A4%E3%83%AC%E3%83%95%E3%82%A1%E3%83%B3)
-[ベントマスター](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%99%E3%83%B3%E3%83%88%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC)
-[ベントオープナー](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%99%E3%83%B3%E3%83%88%E3%82%AA%E3%83%BC%E3%83%97%E3%83%8A%E3%83%BC)
-[ベントハンター](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%99%E3%83%B3%E3%83%88%E3%83%8F%E3%83%B3%E3%82%BF%E3%83%BC)
+- [シェリフ(Pko)](https://github.com/satokazoku/TownOfHost-Pko/wiki/シェリフ%28Pko%29)
+- [パン屋(Pko)](https://github.com/satokazoku/TownOfHost-Pko/wiki/パン屋%28Pko%29)
+- [毒入りパン屋](https://github.com/satokazoku/TownOfHost-Pko/wiki/毒入りパン屋)
+- [トイレファン(Pko)](https://github.com/satokazoku/TownOfHost-Pko/wiki/トイレファン%28Pko%29)
+
+**TOH-Pkoの役職**
+
+- [ナイスイレイサー](https://github.com/satokazoku/TownOfHost-Pko/wiki/ナイスイレイサー)
+- [ナイスゲッサー](https://github.com/satokazoku/TownOfHost-Pko/wiki/ナイスゲッサー)
+- [ナイス猫又](https://github.com/satokazoku/TownOfHost-Pko/wiki/ナイス猫又)
+- [ナイストラッパー](https://github.com/satokazoku/TownOfHost-Pko/wiki/ナイストラッパー)
+- [ナイスリンカー](https://github.com/satokazoku/TownOfHost-Pko/wiki/ナイスリンカー)
+- [ナイステレポーター](https://github.com/satokazoku/TownOfHost-Pko/wiki/ナイステレポーター)
+- [ナイスワーカホリック](https://github.com/satokazoku/TownOfHost-Pko/wiki/ナイスワーカホリック)
+- [魔法少女](https://github.com/satokazoku/TownOfHost-Pko/wiki/魔法少女)
+- [村長](https://github.com/satokazoku/TownOfHost-Pko/wiki/村長)
+- [あやしい占い師](https://github.com/satokazoku/TownOfHost-Pko/wiki/あやしい占い師)
+- [霊媒師](https://github.com/satokazoku/TownOfHost-Pko/wiki/霊媒師)
+- [ジェイラー](https://github.com/satokazoku/TownOfHost-Pko/wiki/ジェイラー)
+- [ニムロッド](https://github.com/satokazoku/TownOfHost-Pko/wiki/ニムロッド)
+- [ワルキューレ](https://github.com/satokazoku/TownOfHost-Pko/wiki/ワルキューレ)
+- [さつまといも](https://github.com/satokazoku/TownOfHost-Pko/wiki/さつまといも)
+- [賢者](https://github.com/satokazoku/TownOfHost-Pko/wiki/賢者)
+- [子方](https://github.com/satokazoku/TownOfHost-Pko/wiki/子方)
+- [ラビット](https://github.com/satokazoku/TownOfHost-Pko/wiki/ラビット)
+- [サンタ](https://github.com/satokazoku/TownOfHost-Pko/wiki/サンタ)
+- [ムービング](https://github.com/satokazoku/TownOfHost-Pko/wiki/ムービング)
+- [プクプク](https://github.com/satokazoku/TownOfHost-Pko/wiki/プクプク)
+- [ヒッチハイカー](https://github.com/satokazoku/TownOfHost-Pko/wiki/ヒッチハイカー)
+
+**AmongUsバニラ・TOH・TOHKの役職**
+
+※TOH-KのWikiページへ移動します
+
+- [オールラウンダー](https://github.com/KYMario/TownOfHost-K/wiki/オールラウンダー)
+- [ナイスアドナー](https://github.com/KYMario/TownOfHost-K/wiki/ナイスアドナー)
+- [ナイスロガー](https://github.com/KYMario/TownOfHost-K/wiki/ナイスロガー)
+- [フォーチュナー](https://github.com/KYMario/TownOfHost-K/wiki/フォーチュナー)
+- [シェリフ](https://github.com/KYMario/TownOfHost-K/wiki/シェリフ)
+- [ミーティングシェリフ](https://github.com/KYMario/TownOfHost-K/wiki/ミーティングシェリフ)
+- [狼少年](https://github.com/KYMario/TownOfHost-K/wiki/狼少年)
+- [占い師](https://github.com/KYMario/TownOfHost-K/wiki/占い師)
+- [ぽんこつ占い師](https://github.com/KYMario/TownOfHost-K/wiki/ぽんこつ占い師)
+- [かけだし占い師](https://github.com/KYMario/TownOfHost-K/wiki/かけだし占い師)
+- [メイヤー](https://github.com/KYMario/TownOfHost-K/wiki/メイヤー)
+- [巫女](https://github.com/KYMario/TownOfHost-K/wiki/巫女)
+- [捜査官](https://github.com/KYMario/TownOfHost-K/wiki/捜査官)
+- [ディクテーター](https://github.com/KYMario/TownOfHost-K/wiki/ディクテーター)
+- [ホワイトハッカー](https://github.com/KYMario/TownOfHost-K/wiki/ホワイトハッカー)
+- [天秤](https://github.com/KYMario/TownOfHost-K/wiki/天秤)
+- [観察者](https://github.com/KYMario/TownOfHost-K/wiki/観察者)
+- [アナライザー](https://github.com/KYMario/TownOfHost-K/wiki/アナライザー)
+- [ウルトラスター](https://github.com/KYMario/TownOfHost-K/wiki/ウルトラスター)
+- [タスクスター](https://github.com/KYMario/TownOfHost-K/wiki/タスクスター)
+- [パン屋](https://github.com/KYMario/TownOfHost-K/wiki/パン屋)
+- [エクスプレス](https://github.com/KYMario/TownOfHost-K/wiki/エクスプレス)
+- [ストルナー](https://github.com/KYMario/TownOfHost-K/wiki/ストルナー)
+- [ベイト](https://github.com/KYMario/TownOfHost-K/wiki/ベイト)
+- [インセンダー](https://github.com/KYMario/TownOfHost-K/wiki/インセンダー)
+- [ギャスプ](https://github.com/KYMario/TownOfHost-K/wiki/ギャスプ)
+- [ガードマスター](https://github.com/KYMario/TownOfHost-K/wiki/ガードマスター)
+- [君臨者](https://github.com/KYMario/TownOfHost-K/wiki/君臨者)
+- [トラッパー](https://github.com/KYMario/TownOfHost-K/wiki/トラッパー)
+- [スニッチ](https://github.com/KYMario/TownOfHost-K/wiki/スニッチ)
+- [ドクター](https://github.com/KYMario/TownOfHost-K/wiki/ドクター)
+- [シーア](https://github.com/KYMario/TownOfHost-K/wiki/シーア)
+- [サイキック](https://github.com/KYMario/TownOfHost-K/wiki/サイキック)
+- [ライター](https://github.com/KYMario/TownOfHost-K/wiki/ライター)
+- [スピードブースター](https://github.com/KYMario/TownOfHost-K/wiki/スピードブースター)
+- [タイムマネージャー](https://github.com/KYMario/TownOfHost-K/wiki/タイムマネージャー)
+- [エフィシェンシー](https://github.com/KYMario/TownOfHost-K/wiki/エフィシェンシー)
+- [サボタージュマスター](https://github.com/KYMario/TownOfHost-K/wiki/サボタージュマスター)
+- [キャンドルライター](https://github.com/KYMario/TownOfHost-K/wiki/キャンドルライター)
+- [雪だるま](https://github.com/KYMario/TownOfHost-K/wiki/雪だるま)
+- [ウォーカー](https://github.com/KYMario/TownOfHost-K/wiki/ウォーカー)
+- [カムバッカー](https://github.com/KYMario/TownOfHost-K/wiki/カムバッカー)
+- [アンドロイド](https://github.com/KYMario/TownOfHost-K/wiki/アンドロイド)
+- [スタッフ](https://github.com/KYMario/TownOfHost-K/wiki/スタッフ)
+- [トイレファン](https://github.com/KYMario/TownOfHost-K/wiki/トイレファン)
+- [ベントマスター](https://github.com/KYMario/TownOfHost-K/wiki/ベントマスター)
+- [ベントオープナー](https://github.com/KYMario/TownOfHost-K/wiki/ベントオープナー)
+- [ベントハンター](https://github.com/KYMario/TownOfHost-K/wiki/ベントハンター)
 
 </details>
 
@@ -251,36 +256,205 @@ Among Usバニラ・TOH・TOHKの役職
 
 <details>
 <summary>🟣 ニュートラル陣営</summary>
+### TOH-hmで追加された役職
 
-- [役職一覧を見る](役職一覧)
+- [コネクター](https://github.com/rar006/TownOfHost-hamo/wiki/コネクター)
+- [スリーパー](https://github.com/rar006/TownOfHost-hamo/wiki/スリーパー)
+- [ヌル](https://github.com/rar006/TownOfHost-hamo/wiki/ヌル)
+- [フェイクジェスター](https://github.com/rar006/TownOfHost-hamo/wiki/フェイクジェスター)
+- [アンチヒーロー](https://github.com/rar006/TownOfHost-hamo/wiki/アンチヒーロー)
+- [ファラオ](https://github.com/rar006/TownOfHost-hamo/wiki/ファラオ)
+- [アライグマ](https://github.com/rar006/TownOfHost-hamo/wiki/アライグマ)
+- [ダークシェリフ](https://github.com/rar006/TownOfHost-hamo/wiki/ダークシェリフ)
+- [ハトホル / セクメト](https://github.com/rar006/TownOfHost-hamo/wiki/ハトホル-セクメト)
+
+### TOH-hamoで仕様が変更された役職
+
+- [ジャッカルドール(Pko)](https://github.com/satokazoku/TownOfHost-Pko/wiki/ジャッカルドール(Pko))
+- [ジェスター(Pko)](https://github.com/satokazoku/TownOfHost-Pko/wiki/ジェスター(Pko))
+- [オポチュニスト(Pko)](https://github.com/satokazoku/TownOfHost-Pko/wiki/オポチュニスト(Pko))
+- [バケネコ(Pko)](https://github.com/satokazoku/TownOfHost-Pko/wiki/バケネコ(Pko))
+
+### TOH-Pkoの役職
+
+- [波動砲ジャッカル](https://github.com/satokazoku/TownOfHost-Pko/wiki/波動砲ジャッカル)
+- [弾](https://github.com/satokazoku/TownOfHost-Pko/wiki/弾)
+- [狩人](https://github.com/satokazoku/TownOfHost-Pko/wiki/狩人)
+- [ハッピージェスター](https://github.com/satokazoku/TownOfHost-Pko/wiki/ハッピージェスター)
+- [弁護士](https://github.com/satokazoku/TownOfHost-Pko/wiki/弁護士)
+- [追跡者](https://github.com/satokazoku/TownOfHost-Pko/wiki/追跡者)
+- [スクラッチャー](https://github.com/satokazoku/TownOfHost-Pko/wiki/スクラッチャー)
+- [決闘者](https://github.com/satokazoku/TownOfHost-Pko/wiki/決闘者)
+- [チャッター](https://github.com/satokazoku/TownOfHost-Pko/wiki/チャッター)
+- [キューピッド](https://github.com/satokazoku/TownOfHost-Pko/wiki/キューピッド)
+- 自殺志願者
+- [ゾンビ](https://github.com/satokazoku/TownOfHost-Pko/wiki/ゾンビ)
+- [ルーラー](https://github.com/satokazoku/TownOfHost-Pko/wiki/ルーラー)
+- [神](https://github.com/satokazoku/TownOfHost-Pko/wiki/神)
+- [陰陽師](https://github.com/satokazoku/TownOfHost-Pko/wiki/陰陽師)
+- [式神](https://github.com/satokazoku/TownOfHost-Pko/wiki/式神)
+- [フリーター](https://github.com/satokazoku/TownOfHost-Pko/wiki/フリーター)
+- [マグロ](https://github.com/satokazoku/TownOfHost-Pko/wiki/マグロ)
+- [スペランカー](https://github.com/satokazoku/TownOfHost-Pko/wiki/スペランカー)
+- [パブロフのオーナー](https://github.com/satokazoku/TownOfHost-Pko/wiki/パブロフのオーナー)
+- [パブロフの犬](https://github.com/satokazoku/TownOfHost-Pko/wiki/パブロフの犬)
+- [スタンドマスター](https://github.com/satokazoku/TownOfHost-Pko/wiki/スタンドマスター)
+- [スタンド](https://github.com/satokazoku/TownOfHost-Pko/wiki/スタンド)
+- [独裁者](https://github.com/satokazoku/TownOfHost-Pko/wiki/独裁者)
+- [バッドガール](https://github.com/satokazoku/TownOfHost-Pko/wiki/バットガール)
+
+### TOH・TOHKの役職
+※リンク先はTOH-KのWikiです
+
+- [ジャッカル](https://github.com/KYMario/TownOfHost-K/wiki/ジャッカル)
+- [ジャッカルエイリアン](https://github.com/KYMario/TownOfHost-K/wiki/ジャッカルエイリアン)
+- [ジャッカルマフィア](https://github.com/KYMario/TownOfHost-K/wiki/ジャッカルマフィア)
+- [ジャッカルウルフ](https://github.com/KYMario/TownOfHost-K/wiki/ジャッカルウルフ)
+- [ジャッカルドール](https://github.com/KYMario/TownOfHost-K/wiki/ジャッカルドール)
+- [カウントキラー](https://github.com/KYMario/TownOfHost-K/wiki/カウントキラー)
+- [ドッペルゲンガー](https://github.com/KYMario/TownOfHost-K/wiki/ドッペルゲンガー)
+- [死神](https://github.com/KYMario/TownOfHost-K/wiki/死神)
+- [リモートキラー](https://github.com/KYMario/TownOfHost-K/wiki/リモートキラー)
+- [エゴイスト](https://github.com/KYMario/TownOfHost-K/wiki/エゴイスト)
+- [アーソニスト](https://github.com/KYMario/TownOfHost-K/wiki/アーソニスト)
+- [シェフ](https://github.com/KYMario/TownOfHost-K/wiki/シェフ)
+- [ペスト医師](https://github.com/KYMario/TownOfHost-K/wiki/ペスト医師)
+- [カースメーカー](https://github.com/KYMario/TownOfHost-K/wiki/カースメーカー)
+- [ジェスター](https://github.com/KYMario/TownOfHost-K/wiki/ジェスター)
+- [エクスキューショナー](https://github.com/KYMario/TownOfHost-K/wiki/エクスキューショナー)
+- [マドンナ](https://github.com/KYMario/TownOfHost-K/wiki/マドンナ)
+- [マスメディア](https://github.com/KYMario/TownOfHost-K/wiki/マスメディア)
+- [ヴァルチャー](https://github.com/KYMario/TownOfHost-K/wiki/ヴァルチャー)
+- [ワーカホリック](https://github.com/KYMario/TownOfHost-K/wiki/ワーカホリック)
+- [サンタクロース](https://github.com/KYMario/TownOfHost-K/wiki/サンタクロース)
+- [バンカー](https://github.com/KYMario/TownOfHost-K/wiki/バンカー)
+- [ミッショナー](https://github.com/KYMario/TownOfHost-K/wiki/ミッショナー)
+- [妖狐](https://github.com/KYMario/TownOfHost-K/wiki/妖狐)
+- [モノクラー](https://github.com/KYMario/TownOfHost-K/wiki/モノクラー)
+- [オポチュニスト](https://github.com/KYMario/TownOfHost-K/wiki/オポチュニスト)
+- [怪盗](https://github.com/KYMario/TownOfHost-K/wiki/怪盗)
+- [テロリスト](https://github.com/KYMario/TownOfHost-K/wiki/テロリスト)
+- [裏切者](https://github.com/KYMario/TownOfHost-K/wiki/裏切者)
+- [シュレディンガーの猫](https://github.com/KYMario/TownOfHost-K/wiki/シュレディンガーの猫)
+- [藁人形](https://github.com/KYMario/TownOfHost-K/wiki/藁人形)
+- [バケネコ](https://github.com/KYMario/TownOfHost-K/wiki/バケネコ)
 
 </details>
 
 <details>
 <summary>🔗 コンビネーション役職</summary>
+#### TOH-P子の役職
 
-- [役職一覧を見る](役職一覧)
+- [加虐者と被虐者](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E5%8A%A0%E8%99%90%E8%80%85%E3%81%A8%E8%A2%AB%E8%99%90%E8%80%85)
+- [ポーカーフェイス](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%83%9D%E3%83%BC%E3%82%AB%E3%83%BC%E3%83%95%E3%82%A7%E3%82%A4%E3%82%B9)
+- [三つ子](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E4%B8%89%E3%81%A4%E5%AD%90)
+
+#### TOH・TOHKの役職
+
+※TOH-KのWikiページへ移動します
+
+- [ドライバーとブレイド](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%89%E3%83%A9%E3%82%A4%E3%83%90%E3%83%BC%E3%81%A8%E3%83%96%E3%83%AC%E3%82%A4%E3%83%89)
+- [アサシンとマーリン](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%A2%E3%82%B5%E3%82%B7%E3%83%B3%E3%81%A8%E3%83%9E%E3%83%BC%E3%83%AA%E3%83%B3)
+- [愚か者と鵺](https://github.com/KYMario/TownOfHost-K/wiki/%E6%84%9A%E3%81%8B%E8%80%85%E3%81%A8%E9%B5%BA)
+- [片思い](https://github.com/KYMario/TownOfHost-K/wiki/%E7%89%87%E6%80%9D%E3%81%84)
+- [ラバーズ](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%A9%E3%83%90%E3%83%BC%E3%82%BA)
+- [双子](https://github.com/KYMario/TownOfHost-K/wiki/%E5%8F%8C%E5%AD%90)
 
 </details>
 
 <details>
 <summary>👻 幽霊役職</summary>
+#### TOH・TOHKの役職
 
-- [役職一覧を見る](役職一覧)
+※TOH-KのWikiページへ移動します
+
+- [ゲームマスター](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC)
+- [デーモントラッカー](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%87%E3%83%BC%E3%83%A2%E3%83%B3%E3%83%88%E3%83%A9%E3%83%83%E3%82%AB%E3%83%BC)
+- [デーモンクラッシャー](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%87%E3%83%BC%E3%83%A2%E3%83%B3%E3%82%AF%E3%83%A9%E3%83%83%E3%82%B7%E3%83%A3%E3%83%BC)
+- [デーモンベンター](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%87%E3%83%BC%E3%83%A2%E3%83%B3%E3%83%99%E3%83%B3%E3%82%BF%E3%83%BC)
+- [デーモンサポーター](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%87%E3%83%BC%E3%83%A2%E3%83%B3%E3%82%B5%E3%83%9D%E3%83%BC%E3%82%BF%E3%83%BC)
+- [アシスティングエンジェル](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%A2%E3%82%B7%E3%82%B9%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%A8%E3%83%B3%E3%82%B8%E3%82%A7%E3%83%AB)
+- [ゴーストボタナー](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%B4%E3%83%BC%E3%82%B9%E3%83%88%E3%83%9C%E3%82%BF%E3%83%8A%E3%83%BC)
+- [ゴーストノイズセンダー](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%B4%E3%83%BC%E3%82%B9%E3%83%88%E3%83%8E%E3%82%A4%E3%82%BA%E3%82%BB%E3%83%B3%E3%83%80%E3%83%BC)
+- [ゴーストリセッター](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%B4%E3%83%BC%E3%82%B9%E3%83%88%E3%83%AA%E3%82%BB%E3%83%83%E3%82%BF%E3%83%BC)
+- [ゴーストルーモア](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%B4%E3%83%BC%E3%82%B9%E3%83%88%E3%83%AB%E3%83%BC%E3%83%A2%E3%82%A2)
+- [守護天使](https://github.com/KYMario/TownOfHost-K/wiki/%E5%AE%88%E8%AD%B7%E5%A4%A9%E4%BD%BF)
 
 </details>
 
 <details>
-<summary>🟡 アドオン</summary>
+<summary>🟡 属性</summary>
+#### TOH-hmで追加された属性
 
-- [役職一覧を見る](役職一覧)
+- [サレンダー](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%82%B5%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC)
+- [レポーティング](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0)
+- [ラストクルーメイト](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%83%A9%E3%82%B9%E3%83%88%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%A1%E3%82%A4%E3%83%88)
+- [シンボル](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%82%B7%E3%83%B3%E3%83%9C%E3%83%AB)
+- [インヘリタンス](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%82%A4%E3%83%B3%E3%83%98%E3%83%AA%E3%82%BF%E3%83%B3%E3%82%B9)
+
+#### TOH-Pkoで追加された属性
+
+**Debuff**
+
+- [セキュアラー](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%82%BB%E3%82%AD%E3%83%A5%E3%82%A2%E3%83%A9%E3%83%BC)
+- [シーラー](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%82%B7%E3%83%BC%E3%83%A9%E3%83%BC)
+- [スタミナー](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%82%B9%E3%82%BF%E3%83%9F%E3%83%8A%E3%83%BC)
+- [ジャンボ](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%9C)
+
+#### TOH・TOHKの属性
+
+※TOH-KのWikiページへ移動します
+
+**その他・ラスト系**
+
+- [徒党](https://github.com/KYMario/TownOfHost-K/wiki/%E5%BE%92%E5%85%9A)
+- [天邪鬼](https://github.com/KYMario/TownOfHost-K/wiki/%E5%A4%A9%E9%82%AA%E9%AC%BC)
+- [ラストインポスター](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%A9%E3%82%B9%E3%83%88%E3%82%A4%E3%83%B3%E3%83%9D%E3%82%B9%E3%82%BF%E3%83%BC)
+- [ラストニュートラル](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%A9%E3%82%B9%E3%83%88%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%88%E3%83%A9%E3%83%AB)
+- [ワークホース](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%AF%E3%83%BC%E3%82%AF%E3%83%9B%E3%83%BC%E3%82%B9)
+- [スタック](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%B9%E3%82%BF%E3%83%83%E3%82%AF)
+
+**Buff**
+
+- [ゲッサー](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%B2%E3%83%83%E3%82%B5%E3%83%BC)
+- [シリアル](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%B7%E3%83%AA%E3%82%A2%E3%83%AB)
+- [マジックハンド](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%9E%E3%82%B8%E3%83%83%E3%82%AF%E3%83%8F%E3%83%B3%E3%83%89)
+- [コネクティング](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%B3%E3%83%8D%E3%82%AF%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0)
+- [ウォッチング](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%A6%E3%82%A9%E3%83%83%E3%83%81%E3%83%B3%E3%82%B0)
+- [プラスポート](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%88)
+- [タイブレーカー](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%BF%E3%82%A4%E3%83%96%E3%83%AC%E3%83%BC%E3%82%AB%E3%83%BC)
+- [オートプシー](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%AA%E3%83%BC%E3%83%88%E3%83%97%E3%82%B7%E3%83%BC)
+- [リベンジャー](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%AA%E3%83%99%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%BC)
+- [スピーディング](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%B9%E3%83%94%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0)
+- [ガーディング](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%AC%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0)
+- [マネジメント](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%9E%E3%83%8D%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88)
+- [シーイング](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%B7%E3%83%BC%E3%82%A4%E3%83%B3%E3%82%B0)
+- [オープナー](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%AA%E3%83%BC%E3%83%97%E3%83%8A%E3%83%BC)
+- [ライティング](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%A9%E3%82%A4%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0)
+- [ムーン](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%A0%E3%83%BC%E3%83%B3)
+
+**Debuff**
+
+- [アムネシア](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%A2%E3%83%A0%E3%83%8D%E3%82%B7%E3%82%A2)
+- [ニュース](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9)
+- [スロースターター](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%B9%E3%83%AD%E3%83%BC%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%BF%E3%83%BC)
+- [一匹狼](https://github.com/KYMario/TownOfHost-K/wiki/%E4%B8%80%E5%8C%B9%E7%8B%BC)
+- [ノットヴォウター](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%8E%E3%83%83%E3%83%88%E3%83%B4%E3%82%A9%E3%82%A6%E3%82%BF%E3%83%BC)
+- [イレクター](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%A4%E3%83%AC%E3%82%AF%E3%82%BF%E3%83%BC)
+- [インフォプアー](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%A4%E3%83%B3%E3%83%95%E3%82%A9%E3%83%97%E3%82%A2%E3%83%BC)
+- [ノンレポート](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%8E%E3%83%B3%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88)
+- [サングラス](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%B5%E3%83%B3%E3%82%B0%E3%83%A9%E3%82%B9)
+- [トランスパレント](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%88%E3%83%A9%E3%83%B3%E3%82%B9%E3%83%91%E3%83%AC%E3%83%B3%E3%83%88)
+- [ウォーター](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%BF%E3%83%BC)
+- [クラムシー](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%AF%E3%83%A9%E3%83%A0%E3%82%B7%E3%83%BC)
+- [スラッカー](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%B9%E3%83%A9%E3%83%83%E3%82%AB%E3%83%BC)
 
 </details>
 
 <details>
 <summary>🗑️ リストラされた役職</summary>
 
-- [一覧を見る](役職一覧#リストラされた役職)
+まだないです
 
 </details>
 
