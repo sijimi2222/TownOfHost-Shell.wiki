@@ -1,6 +1,7 @@
 # TownOfHost-Shell Wiki
 
 TownOfHost-Shell の公式Wikiです。
+![alt](https://cdn.discordapp.com/attachments/1413468354076868689/1552325183266881536/37_20260923232550.png?ex=6ab532fc&is=6ab3e17c&hm=2f9a845bc1684354a6cff93e1e17aee9f6458e5aef4e9ef2a5b1c579d7f568ee&)
 
 ## TownOfHost-Shellについて
 TownOfHost-Shell は、TownOfHost-hamo をベースにした Among Us のHost-Only MODです。
