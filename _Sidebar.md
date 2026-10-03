@@ -496,7 +496,7 @@
 <details>
 <summary>✨ 新役職</summary>
 
-- [タイガー](タイガー)
+
 
 
 </details>
