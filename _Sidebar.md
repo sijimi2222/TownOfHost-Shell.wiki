@@ -257,10 +257,8 @@
 - [エフィシェンシー](https://github.com/KYMario/TownOfHost-K/wiki/エフィシェンシー)
 - [サボタージュマスター](https://github.com/KYMario/TownOfHost-K/wiki/サボタージュマスター)
 - [キャンドルライター](https://github.com/KYMario/TownOfHost-K/wiki/キャンドルライター)
-- [雪だるま](https://github.com/KYMario/TownOfHost-K/wiki/雪だるま)
 - [ウォーカー](https://github.com/KYMario/TownOfHost-K/wiki/ウォーカー)
 - [カムバッカー](https://github.com/KYMario/TownOfHost-K/wiki/カムバッカー)
-- [アンドロイド](https://github.com/KYMario/TownOfHost-K/wiki/アンドロイド)
 - [スタッフ](https://github.com/KYMario/TownOfHost-K/wiki/スタッフ)
 - [トイレファン](https://github.com/KYMario/TownOfHost-K/wiki/トイレファン)
 - [ベントマスター](https://github.com/KYMario/TownOfHost-K/wiki/ベントマスター)
@@ -490,7 +488,8 @@
 <details>
 <summary>🗑️ リストラされた役職</summary>
 
-まだないです
+- [アンドロイド](https://github.com/KYMario/TownOfHost-K/wiki/アンドロイド)
+- [雪だるま](https://github.com/KYMario/TownOfHost-K/wiki/雪だるま)
 
 </details>
 
