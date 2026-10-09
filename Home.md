@@ -9,7 +9,7 @@ TownOfHost-Shell は、TownOfHost-hamo をベースにした Among Us のHost-On
 MODを導入していないVanillaプレイヤーも参加できます。
 
 ## 対応バージョン
-- Among Us: 2026.8.18
+- Among Us: 2026.19.0
 - TownOfHost-Shell: v2.0.0
 
 ## ページ一覧
