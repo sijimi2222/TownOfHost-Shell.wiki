@@ -10,7 +10,7 @@ MODを導入していないVanillaプレイヤーも参加できます。
 
 ## 対応バージョン
 - Among Us: 2026.8.18
-- TownOfHost-Shell: v1.0.1
+- TownOfHost-Shell: v2.0.0
 
 ## ページ一覧
 - [導入方法](導入方法)
