@@ -116,6 +116,7 @@
 ### ✨ TownOfHost-Shellで追加された役職
 - [清掃員](https://github.com/sijimi2222/TownOfHost-Shell/wiki/清掃員) 
 - [ダークエンハイサー](ダークエンハイサー) (制作予定)
+- [白兎](白兎) (制作予定)
 
 #### TOH-hmで追加された役職
 
