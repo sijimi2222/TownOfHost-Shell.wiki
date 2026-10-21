@@ -153,10 +153,14 @@
 
 #### TOH-hmで追加された役職
 
+※リンク先はTOH-hmのWikiです
+
 - [マッドカイザー](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%83%9E%E3%83%83%E3%83%89%E3%82%AB%E3%82%A4%E3%82%B6%E3%83%BC)
 - [マッドカウント](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%83%9E%E3%83%83%E3%83%89%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88)
 
 #### TOH-Pkoの役職
+
+※リンク先はTOH-PkyのWikiです
 
 - [ブラックサンタ](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%83%96%E3%83%A9%E3%83%83%E3%82%AF%E3%82%B5%E3%83%B3%E3%82%BF)
 - [マッドサイコ](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%83%9E%E3%83%83%E3%83%89%E3%82%B5%E3%82%A4%E3%82%B3)
@@ -174,16 +178,13 @@
 - [マッドベイト](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%9E%E3%83%83%E3%83%89%E3%83%99%E3%82%A4%E3%83%88)
 - [マッドテラー](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%9E%E3%83%83%E3%83%89%E3%83%86%E3%83%A9%E3%83%BC)
 - [マッドハッカー](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%9E%E3%83%83%E3%83%89%E3%83%8F%E3%83%83%E3%82%AB%E3%83%BC)
-- [マドリデュース](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%9E%E3%83%83%E3%83%89%E3%83%AA%E3%83%87%E3%83%A5%E3%83%BC%E3%82%B9)
+- [マッドリデュース](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%9E%E3%83%83%E3%83%89%E3%83%AA%E3%83%87%E3%83%A5%E3%83%BC%E3%82%B9)
 - [マッドアベンジャー](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%9E%E3%83%83%E3%83%89%E3%82%A2%E3%83%99%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%BC)
 - [マッドジェスター](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%9E%E3%83%83%E3%83%89%E3%82%B8%E3%82%A7%E3%82%B9%E3%82%BF%E3%83%BC)
 - [マッドベトレイヤー](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%9E%E3%83%83%E3%83%89%E3%83%99%E3%83%88%E3%83%AC%E3%82%A4%E3%83%A4%E3%83%BC)
 - [マッドワーカー](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%9E%E3%83%83%E3%83%89%E3%83%AF%E3%83%BC%E3%82%AB%E3%83%BC)
-- [サイドキックマッドメイト](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%B5%E3%82%A4%E3%83%89%E3%82%AD%E3%83%83%E3%82%AF%E3%83%9E%E3%83%83%E3%83%89%E3%83%A1%E3%82%A4%E3%83%88)
 - [マッドウェア](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%9E%E3%83%83%E3%83%89%E3%82%A6%E3%82%A7%E3%82%A2)
-
-#### 設定
-
+- [サイドキックマッドメイト](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%B5%E3%82%A4%E3%83%89%E3%82%AD%E3%83%83%E3%82%AF%E3%83%9E%E3%83%83%E3%83%89%E3%83%A1%E3%82%A4%E3%83%88)
 - [マッドメイト系役職の設定](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%9E%E3%83%83%E3%83%89%E3%83%A1%E3%82%A4%E3%83%88%E7%B3%BB%E5%BD%B9%E8%81%B7%E3%81%AE%E8%A8%AD%E5%AE%9A)
 
 </details>
