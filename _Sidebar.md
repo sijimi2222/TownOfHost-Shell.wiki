@@ -363,15 +363,20 @@
 
 ※リンク先はTOH-hmのWikiです
 
-- [コネクター](https://github.com/rar006/TownOfHost-hamo/wiki/コネクター)
-- [スリーパー](https://github.com/rar006/TownOfHost-hamo/wiki/スリーパー)
-- [ヌル](https://github.com/rar006/TownOfHost-hamo/wiki/ヌル)
-- [フェイクジェスター](https://github.com/rar006/TownOfHost-hamo/wiki/フェイクジェスター)
-- [アンチヒーロー](https://github.com/rar006/TownOfHost-hamo/wiki/アンチヒーロー)
-- [ファラオ](https://github.com/rar006/TownOfHost-hamo/wiki/ファラオ)
-- [アライグマ](https://github.com/rar006/TownOfHost-hamo/wiki/アライグマ)
-- [ダークシェリフ](https://github.com/rar006/TownOfHost-hamo/wiki/ダークシェリフ)
-- [ハトホル / セクメト](https://github.com/rar006/TownOfHost-hamo/wiki/ハトホル-セクメト)
+- [コネクター](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%82%B3%E3%83%8D%E3%82%AF%E3%82%BF%E3%83%BC)
+- [スリーパー](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%82%B9%E3%83%AA%E3%83%BC%E3%83%91%E3%83%BC)
+- [ヌル](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%83%8C%E3%83%AB)
+- [フェイクジェスター](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%83%95%E3%82%A7%E3%82%A4%E3%82%AF%E3%82%B8%E3%82%A7%E3%82%B9%E3%82%BF%E3%83%BC)
+- [アンチヒーロー](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%82%A2%E3%83%B3%E3%83%81%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC)
+- [ファラオ](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%83%95%E3%82%A1%E3%83%A9%E3%82%AA)
+- [アライグマ](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%82%A2%E3%83%A9%E3%82%A4%E3%82%B0%E3%83%9E)
+- [ダークシェリフ](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%83%80%E3%83%BC%E3%82%AF%E3%82%B7%E3%82%A7%E3%83%AA%E3%83%95)
+- [ハトホル/セクメト](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%83%8F%E3%83%88%E3%83%9B%E3%83%AB-%E3%82%BB%E3%82%AF%E3%83%A1%E3%83%88)
+- [カレイ](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%82%AB%E3%83%AC%E3%82%A4)
+- [ルパン(+アルセーヌ)](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%83%AB%E3%83%91%E3%83%B3%28-%E3%82%A2%E3%83%AB%E3%82%BB%E3%83%BC%E3%83%8C%29)
+- [ダオシー(+キョンシー)](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%83%80%E3%82%AA%E3%82%B7%E3%83%BC%28-%E3%82%AD%E3%83%A7%E3%83%B3%E3%82%B7%E3%83%BC%29)
+- [カタリスト(+コンダクター)](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%82%AB%E3%82%BF%E3%83%AA%E3%82%B9%E3%83%88%28-%E3%82%B3%E3%83%B3%E3%83%80%E3%82%AF%E3%82%BF%E3%83%BC%29)
+- [パリティ](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%83%91%E3%83%AA%E3%83%86%E3%82%A3)
 
 **TOH-Pkoで仕様が変更された役職**
 
@@ -516,6 +521,12 @@
 - [ラストクルーメイト](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%83%A9%E3%82%B9%E3%83%88%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%A1%E3%82%A4%E3%83%88)
 - [シンボル](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%82%B7%E3%83%B3%E3%83%9C%E3%83%AB)
 - [インヘリタンス](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%82%A4%E3%83%B3%E3%83%98%E3%83%AA%E3%82%BF%E3%83%B3%E3%82%B9)
+- [サバイビング](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%82%B5%E3%83%90%E3%82%A4%E3%83%93%E3%83%B3%E3%82%B0)
+- [バーサーカー](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%83%90%E3%83%BC%E3%82%B5%E3%83%BC%E3%82%AB%E3%83%BC)
+- [タフガイ](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%82%BF%E3%83%95%E3%82%AC%E3%82%A4)
+- [共存症](https://github.com/rar006/TownOfHost-hamo/wiki/%E5%85%B1%E5%AD%98%E7%97%87)
+- [マーダー](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%83%9E%E3%83%BC%E3%83%80%E3%83%BC)
+- [べトレイゲッサー](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%81%B9%E3%83%88%E3%83%AC%E3%82%A4%E3%82%B2%E3%83%83%E3%82%B5%E3%83%BC)
 
 #### TOH-Pkoで追加された属性
 
