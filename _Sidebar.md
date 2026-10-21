@@ -442,6 +442,7 @@
 
 <details>
 <summary>🔗 コンビネーション役職</summary>
+
 **TOH-Pkoの役職**
 
 ※TOH-PkoのWikiページに移動します
@@ -505,11 +506,15 @@
 
 #### TOH-Pkoで追加された属性
 
-**Debuff**
+==Buff==
+- [カルテ](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%82%AB%E3%83%AB%E3%83%86)
 
+==Debuff==
 - [セキュアラー](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%82%BB%E3%82%AD%E3%83%A5%E3%82%A2%E3%83%A9%E3%83%BC)
 - [シーラー](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%82%B7%E3%83%BC%E3%83%A9%E3%83%BC)
+- [シルバーブザー](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%82%B7%E3%83%AB%E3%83%90%E3%83%BC%E3%83%96%E3%82%B6%E3%83%BC)
 - [スタミナー](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%82%B9%E3%82%BF%E3%83%9F%E3%83%8A%E3%83%BC)
+- [ボーダー](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%83%9C%E3%83%BC%E3%83%80%E3%83%BC)
 - [ジャンボ](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%9C)
 
 #### TOH・TOHKの属性
@@ -525,7 +530,7 @@
 - [ワークホース](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%AF%E3%83%BC%E3%82%AF%E3%83%9B%E3%83%BC%E3%82%B9)
 - [スタック](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%B9%E3%82%BF%E3%83%83%E3%82%AF)
 
-**Buff**
+==Buff==
 
 - [ゲッサー](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%B2%E3%83%83%E3%82%B5%E3%83%BC)
 - [シリアル](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%B7%E3%83%AA%E3%82%A2%E3%83%AB)
@@ -544,7 +549,7 @@
 - [ライティング](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%A9%E3%82%A4%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0)
 - [ムーン](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%A0%E3%83%BC%E3%83%B3)
 
-**Debuff**
+==Debuff==
 
 - [アムネシア](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%A2%E3%83%A0%E3%83%8D%E3%82%B7%E3%82%A2)
 - [ニュース](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9)
