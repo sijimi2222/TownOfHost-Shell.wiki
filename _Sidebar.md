@@ -285,12 +285,13 @@ TOH-hmで追加された役職
 - [ダークシェリフ](https://github.com/rar006/TownOfHost-hamo/wiki/ダークシェリフ)
 - [ハトホル / セクメト](https://github.com/rar006/TownOfHost-hamo/wiki/ハトホル-セクメト)
 
-### TOH-hamoで仕様が変更された役職
+### TOH-Pkoで仕様が変更された役職
 
-- [ジャッカルドール(Pko)](https://github.com/satokazoku/TownOfHost-Pko/wiki/ジャッカルドール(Pko))
-- [ジェスター(Pko)](https://github.com/satokazoku/TownOfHost-Pko/wiki/ジェスター(Pko))
-- [オポチュニスト(Pko)](https://github.com/satokazoku/TownOfHost-Pko/wiki/オポチュニスト(Pko))
-- [バケネコ(Pko)](https://github.com/satokazoku/TownOfHost-Pko/wiki/バケネコ(Pko))
+- [ジャッカルドール(Pko)](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%82%B8%E3%83%A3%E3%83%83%E3%82%AB%E3%83%AB%E3%83%89%E3%83%BC%E3%83%AB%28Pko%29)
+- [ジェスター(Pko)](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%82%B8%E3%82%A7%E3%82%B9%E3%82%BF%E3%83%BC%28Pko%29)
+- [オポチュニスト(Pko)](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%82%AA%E3%83%9D%E3%83%81%E3%83%A5%E3%83%8B%E3%82%B9%E3%83%88%28Pko%29)
+- [バケネコ(Pko)](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%83%90%E3%82%B1%E3%83%8D%E3%82%B3%28Pko%29)
+- [マスメディア(Pko)](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%83%9E%E3%82%B9%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%28Pko%29)
 
 ### TOH-Pkoの役職
 
