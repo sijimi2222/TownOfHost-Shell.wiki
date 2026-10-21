@@ -350,6 +350,8 @@
 
 **TOH-hmで追加された役職** 
 
+※リンク先はTOH-hmのWikiです
+
 - [コネクター](https://github.com/rar006/TownOfHost-hamo/wiki/コネクター)
 - [スリーパー](https://github.com/rar006/TownOfHost-hamo/wiki/スリーパー)
 - [ヌル](https://github.com/rar006/TownOfHost-hamo/wiki/ヌル)
@@ -368,7 +370,9 @@
 - [バケネコ(Pko)](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%83%90%E3%82%B1%E3%83%8D%E3%82%B3%28Pko%29)
 - [マスメディア(Pko)](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%83%9E%E3%82%B9%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%28Pko%29)
 
-### TOH-Pkoの役職
+**TOH-Pkoの役職**
+
+※リンク先はTOH-PkoのWikiです
 
 - [波動砲ジャッカル](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E6%B3%A2%E5%8B%95%E7%A0%B2%E3%82%B8%E3%83%A3%E3%83%83%E3%82%AB%E3%83%AB)&[弾](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E5%BC%BE)
 - [ドールベトレイヤー](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%83%89%E3%83%BC%E3%83%AB%E3%83%99%E3%83%88%E3%83%AC%E3%82%A4%E3%83%A4%E3%83%BC)
@@ -397,7 +401,8 @@
 - [バットガール](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%83%90%E3%83%83%E3%83%88%E3%82%AC%E3%83%BC%E3%83%AB)
 - [フリーター](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%83%95%E3%83%AA%E3%83%BC%E3%82%BF%E3%83%BC)
 
-### TOH・TOHKの役職
+**TOH・TOHKの役職**
+
 ※リンク先はTOH-KのWikiです
 
 - [ジャッカル](https://github.com/KYMario/TownOfHost-K/wiki/ジャッカル)
@@ -437,13 +442,15 @@
 
 <details>
 <summary>🔗 コンビネーション役職</summary>
-#### TOH-Pkoの役職
+**TOH-Pkoの役職**
+
+※TOH-PkoのWikiページに移動します
 
 - [加虐者と被虐者](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E5%8A%A0%E8%99%90%E8%80%85%E3%81%A8%E8%A2%AB%E8%99%90%E8%80%85)
 - [ポーカーフェイス](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%83%9D%E3%83%BC%E3%82%AB%E3%83%BC%E3%83%95%E3%82%A7%E3%82%A4%E3%82%B9)
 - [三つ子](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E4%B8%89%E3%81%A4%E5%AD%90)
 
-#### TOH・TOHKの役職
+**TOH・TOHKの役職**
 
 ※TOH-KのWikiページへ移動します
 
@@ -451,7 +458,7 @@
 - [アサシンとマーリン](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%A2%E3%82%B5%E3%82%B7%E3%83%B3%E3%81%A8%E3%83%9E%E3%83%BC%E3%83%AA%E3%83%B3)
 - [愚か者と鵺](https://github.com/KYMario/TownOfHost-K/wiki/%E6%84%9A%E3%81%8B%E8%80%85%E3%81%A8%E9%B5%BA)
 - [片思い](https://github.com/KYMario/TownOfHost-K/wiki/%E7%89%87%E6%80%9D%E3%81%84)
-- [ラバーズ](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%A9%E3%83%90%E3%83%BC%E3%82%BA)
+- [ラバーズ](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%A9%E3%83%90%E3%83%BC%E3%82%BA) (ラバーズ,(色)ラバーズ)
 - [双子](https://github.com/KYMario/TownOfHost-K/wiki/%E5%8F%8C%E5%AD%90)
 
 </details>
