@@ -215,6 +215,8 @@
 
 **TOH-hmで追加された役職**
 
+※リンク先はTOH-hmのWikiです
+
 - [レジェンドスター](https://github.com/rar006/TownOfHost-hamo/wiki/レジェンドスター)
 - ノーチラス
 - 大統領
@@ -231,6 +233,8 @@
 - [トイレファン(Pko)](https://github.com/satokazoku/TownOfHost-Pko/wiki/トイレファン%28Pko%29)
 
 **TOH-Pkoの役職**
+
+※リンク先はTOH-PkoのWikiです
 
 - [ナイスイレイサー](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%83%8A%E3%82%A4%E3%82%B9%E3%82%A4%E3%83%AC%E3%82%A4%E3%82%B5%E3%83%BC)
 - [ナイスゲッサー](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%83%8A%E3%82%A4%E3%82%B9%E3%82%B2%E3%83%83%E3%82%B5%E3%83%BC)
@@ -266,52 +270,62 @@
 
 ※TOH-KのWikiページへ移動します
 
-- [オールラウンダー](https://github.com/KYMario/TownOfHost-K/wiki/オールラウンダー)
-- [ナイスアドナー](https://github.com/KYMario/TownOfHost-K/wiki/ナイスアドナー)
-- [ナイスロガー](https://github.com/KYMario/TownOfHost-K/wiki/ナイスロガー)
-- [フォーチュナー](https://github.com/KYMario/TownOfHost-K/wiki/フォーチュナー)
-- [シェリフ](https://github.com/KYMario/TownOfHost-K/wiki/シェリフ)
-- [ミーティングシェリフ](https://github.com/KYMario/TownOfHost-K/wiki/ミーティングシェリフ)
-- [狼少年](https://github.com/KYMario/TownOfHost-K/wiki/狼少年)
-- [占い師](https://github.com/KYMario/TownOfHost-K/wiki/占い師)
-- [ぽんこつ占い師](https://github.com/KYMario/TownOfHost-K/wiki/ぽんこつ占い師)
-- [かけだし占い師](https://github.com/KYMario/TownOfHost-K/wiki/かけだし占い師)
-- [メイヤー](https://github.com/KYMario/TownOfHost-K/wiki/メイヤー)
-- [巫女](https://github.com/KYMario/TownOfHost-K/wiki/巫女)
-- [捜査官](https://github.com/KYMario/TownOfHost-K/wiki/捜査官)
-- [ディクテーター](https://github.com/KYMario/TownOfHost-K/wiki/ディクテーター)
-- [ホワイトハッカー](https://github.com/KYMario/TownOfHost-K/wiki/ホワイトハッカー)
-- [天秤](https://github.com/KYMario/TownOfHost-K/wiki/天秤)
-- [観察者](https://github.com/KYMario/TownOfHost-K/wiki/観察者)
-- [アナライザー](https://github.com/KYMario/TownOfHost-K/wiki/アナライザー)
-- [ウルトラスター](https://github.com/KYMario/TownOfHost-K/wiki/ウルトラスター)
-- [タスクスター](https://github.com/KYMario/TownOfHost-K/wiki/タスクスター)
-- [パン屋](https://github.com/KYMario/TownOfHost-K/wiki/パン屋)
-- [エクスプレス](https://github.com/KYMario/TownOfHost-K/wiki/エクスプレス)
-- [ストルナー](https://github.com/KYMario/TownOfHost-K/wiki/ストルナー)
-- [ベイト](https://github.com/KYMario/TownOfHost-K/wiki/ベイト)
-- [インセンダー](https://github.com/KYMario/TownOfHost-K/wiki/インセンダー)
-- [ギャスプ](https://github.com/KYMario/TownOfHost-K/wiki/ギャスプ)
-- [ガードマスター](https://github.com/KYMario/TownOfHost-K/wiki/ガードマスター)
-- [君臨者](https://github.com/KYMario/TownOfHost-K/wiki/君臨者)
-- [トラッパー](https://github.com/KYMario/TownOfHost-K/wiki/トラッパー)
-- [スニッチ](https://github.com/KYMario/TownOfHost-K/wiki/スニッチ)
-- [ドクター](https://github.com/KYMario/TownOfHost-K/wiki/ドクター)
-- [シーア](https://github.com/KYMario/TownOfHost-K/wiki/シーア)
-- [サイキック](https://github.com/KYMario/TownOfHost-K/wiki/サイキック)
-- [ライター](https://github.com/KYMario/TownOfHost-K/wiki/ライター)
-- [スピードブースター](https://github.com/KYMario/TownOfHost-K/wiki/スピードブースター)
-- [タイムマネージャー](https://github.com/KYMario/TownOfHost-K/wiki/タイムマネージャー)
-- [エフィシェンシー](https://github.com/KYMario/TownOfHost-K/wiki/エフィシェンシー)
-- [サボタージュマスター](https://github.com/KYMario/TownOfHost-K/wiki/サボタージュマスター)
-- [キャンドルライター](https://github.com/KYMario/TownOfHost-K/wiki/キャンドルライター)
-- [ウォーカー](https://github.com/KYMario/TownOfHost-K/wiki/ウォーカー)
-- [カムバッカー](https://github.com/KYMario/TownOfHost-K/wiki/カムバッカー)
-- [スタッフ](https://github.com/KYMario/TownOfHost-K/wiki/スタッフ)
-- [トイレファン](https://github.com/KYMario/TownOfHost-K/wiki/トイレファン)
-- [ベントマスター](https://github.com/KYMario/TownOfHost-K/wiki/ベントマスター)
-- [ベントオープナー](https://github.com/KYMario/TownOfHost-K/wiki/ベントオープナー)
-- [ベントハンター](https://github.com/KYMario/TownOfHost-K/wiki/ベントハンター)
+- エンジニア
+- 科学者
+- トラッカー
+- ノイズメーカー
+- [オールラウンダー](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%AA%E3%83%BC%E3%83%AB%E3%83%A9%E3%82%A6%E3%83%B3%E3%83%80%E3%83%BC)
+- [ナイスアドナー](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%8A%E3%82%A4%E3%82%B9%E3%82%A2%E3%83%89%E3%83%8A%E3%83%BC)
+- [ナイスロガー](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%8A%E3%82%A4%E3%82%B9%E3%83%AD%E3%82%AC%E3%83%BC)
+- [フォーチュナー](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%95%E3%82%A9%E3%83%BC%E3%83%81%E3%83%A5%E3%83%8A%E3%83%BC)
+- [シェリフ](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%B7%E3%82%A7%E3%83%AA%E3%83%95)
+- [スイッチシェリフ](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81%E3%82%B7%E3%82%A7%E3%83%AA%E3%83%95)
+- [ミーティングシェリフ](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%9F%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B7%E3%82%A7%E3%83%AA%E3%83%95)
+- [狼少年](https://github.com/KYMario/TownOfHost-K/wiki/%E7%8B%BC%E5%B0%91%E5%B9%B4)
+- [占い師](https://github.com/KYMario/TownOfHost-K/wiki/%E5%8D%A0%E3%81%84%E5%B8%AB)
+- [ぽんこつ占い師](https://github.com/KYMario/TownOfHost-K/wiki/%E3%81%BD%E3%82%93%E3%81%93%E3%81%A4%E5%8D%A0%E3%81%84%E5%B8%AB)
+- [かけだし占い師](https://github.com/KYMario/TownOfHost-K/wiki/%E3%81%8B%E3%81%91%E3%81%A0%E3%81%97%E5%8D%A0%E3%81%84%E5%B8%AB)
+- [メイヤー](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%A1%E3%82%A4%E3%83%A4%E3%83%BC)
+- [巫女](https://github.com/KYMario/TownOfHost-K/wiki/%E5%B7%AB%E5%A5%B3)
+- [捜査官](https://github.com/KYMario/TownOfHost-K/wiki/%E6%8D%9C%E6%9F%BB%E5%AE%98)
+- [ディクテーター](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%87%E3%82%A3%E3%82%AF%E3%83%86%E3%83%BC%E3%82%BF%E3%83%BC)
+- [ホワイトハッカー](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%9B%E3%83%AF%E3%82%A4%E3%83%88%E3%83%8F%E3%83%83%E3%82%AB%E3%83%BC)
+- [天秤](https://github.com/KYMario/TownOfHost-K/wiki/%E5%A4%A9%E7%A7%A4)
+- [観察者](https://github.com/KYMario/TownOfHost-K/wiki/%E8%A6%B3%E5%AF%9F%E8%80%85)
+- [アナライザー](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%A2%E3%83%8A%E3%83%A9%E3%82%A4%E3%82%B6%E3%83%BC)
+- [ウルトラスター](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%A6%E3%83%AB%E3%83%88%E3%83%A9%E3%82%B9%E3%82%BF%E3%83%BC)
+- [タスクスター](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%BF%E3%82%B9%E3%82%AF%E3%82%B9%E3%82%BF%E3%83%BC)
+- [パン屋](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%91%E3%83%B3%E5%B1%8B)
+- [エクスプレス](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%A8%E3%82%AF%E3%82%B9%E3%83%97%E3%83%AC%E3%82%B9)
+- [ストルナー](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%B9%E3%83%88%E3%83%AB%E3%83%8A%E3%83%BC)
+- [ベイト](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%99%E3%82%A4%E3%83%88)
+- [インセンダー](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%A4%E3%83%B3%E3%82%BB%E3%83%B3%E3%83%80%E3%83%BC)
+- [ギャスプ](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%AE%E3%83%A3%E3%82%B9%E3%83%97)
+- [ガードマスター](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%AC%E3%83%BC%E3%83%89%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC)
+- [君臨者](https://github.com/KYMario/TownOfHost-K/wiki/%E5%90%9B%E8%87%A8%E8%80%85)
+- [トラッパー](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%88%E3%83%A9%E3%83%83%E3%83%91%E3%83%BC)
+- [スニッチ](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%B9%E3%83%8B%E3%83%83%E3%83%81)
+- [ドクター](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%89%E3%82%AF%E3%82%BF%E3%83%BC)
+- [シーア](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%B7%E3%83%BC%E3%82%A2)
+- [サイキック](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%B5%E3%82%A4%E3%82%AD%E3%83%83%E3%82%AF)
+- [サテライト](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%B5%E3%83%86%E3%83%A9%E3%82%A4%E3%83%88)
+- [ライター](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%A9%E3%82%A4%E3%82%BF%E3%83%BC)
+- [スピードブースター](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%B9%E3%83%94%E3%83%BC%E3%83%89%E3%83%96%E3%83%BC%E3%82%B9%E3%82%BF%E3%83%BC)
+- [タイムマネージャー](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%9E%E3%83%8D%E3%83%BC%E3%82%B8%E3%83%A3%E3%83%BC)
+- [エフィシェンシー](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%A8%E3%83%95%E3%82%A3%E3%82%B7%E3%82%A7%E3%83%B3%E3%82%B7%E3%83%BC)
+- [サボタージュマスター](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%B5%E3%83%9C%E3%82%BF%E3%83%BC%E3%82%B8%E3%83%A5%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC)
+- [キャンドルライター](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%89%E3%83%AB%E3%83%A9%E3%82%A4%E3%82%BF%E3%83%BC)
+- [シャイボーイ](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%B7%E3%83%A3%E3%82%A4%E3%83%9C%E3%83%BC%E3%82%A4)
+- [雪だるま](https://github.com/KYMario/TownOfHost-K/wiki/%E9%9B%AA%E3%81%A0%E3%82%8B%E3%81%BE)
+- [ウォーカー](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%AB%E3%83%BC)
+- [カムバッカー](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%AB%E3%83%A0%E3%83%90%E3%83%83%E3%82%AB%E3%83%BC)
+- [アンドロイド](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%A2%E3%83%B3%E3%83%89%E3%83%AD%E3%82%A4%E3%83%89)
+- [スタッフ](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%B9%E3%82%BF%E3%83%83%E3%83%95)
+- [トイレファン](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%88%E3%82%A4%E3%83%AC%E3%83%95%E3%82%A1%E3%83%B3)
+- [ベントマスター](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%99%E3%83%B3%E3%83%88%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC)
+- [ベントオープナー](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%99%E3%83%B3%E3%83%88%E3%82%AA%E3%83%BC%E3%83%97%E3%83%8A%E3%83%BC)
+- [ベントハンター](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%99%E3%83%B3%E3%83%88%E3%83%8F%E3%83%B3%E3%82%BF%E3%83%BC)
+- [クルーメイト役職の設定](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%A1%E3%82%A4%E3%83%88%E5%BD%B9%E8%81%B7%E3%81%AE%E8%A8%AD%E5%AE%9A)
 
 </details>
 
