@@ -89,8 +89,6 @@ TOH-hmで追加された役職
 
 #### TOH-Pkoの役職
 
-- [マッドシェリフ](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%83%9E%E3%83%83%E3%83%89%E3%82%B7%E3%82%A7%E3%83%AA%E3%83%95)
-- [黒猫](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E9%BB%92%E7%8C%AB)
 - [ブラックサンタ](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%83%96%E3%83%A9%E3%83%83%E3%82%AF%E3%82%B5%E3%83%B3%E3%82%BF)
 - [マッドサイコ](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%83%9E%E3%83%83%E3%83%89%E3%82%B5%E3%82%A4%E3%82%B3)
 
