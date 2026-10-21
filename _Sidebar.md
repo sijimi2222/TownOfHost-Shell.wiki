@@ -273,7 +273,7 @@ TOH-hmで追加された役職
 - [アビター](アビター) (制作予定)
 - [デザイナー](デザイナー) (制作予定)
 
-### TOH-hmで追加された役職
+**TOH-hmで追加された役職** 
 
 - [コネクター](https://github.com/rar006/TownOfHost-hamo/wiki/コネクター)
 - [スリーパー](https://github.com/rar006/TownOfHost-hamo/wiki/スリーパー)
@@ -285,7 +285,7 @@ TOH-hmで追加された役職
 - [ダークシェリフ](https://github.com/rar006/TownOfHost-hamo/wiki/ダークシェリフ)
 - [ハトホル / セクメト](https://github.com/rar006/TownOfHost-hamo/wiki/ハトホル-セクメト)
 
-### TOH-Pkoで仕様が変更された役職
+**TOH-Pkoで仕様が変更された役職**
 
 - [ジャッカルドール(Pko)](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%82%B8%E3%83%A3%E3%83%83%E3%82%AB%E3%83%AB%E3%83%89%E3%83%BC%E3%83%AB%28Pko%29)
 - [ジェスター(Pko)](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%82%B8%E3%82%A7%E3%82%B9%E3%82%BF%E3%83%BC%28Pko%29)
@@ -295,31 +295,32 @@ TOH-hmで追加された役職
 
 ### TOH-Pkoの役職
 
-- [波動砲ジャッカル](https://github.com/satokazoku/TownOfHost-Pko/wiki/波動砲ジャッカル)
-- [弾](https://github.com/satokazoku/TownOfHost-Pko/wiki/弾)
-- [狩人](https://github.com/satokazoku/TownOfHost-Pko/wiki/狩人)
-- [ハッピージェスター](https://github.com/satokazoku/TownOfHost-Pko/wiki/ハッピージェスター)
-- [弁護士](https://github.com/satokazoku/TownOfHost-Pko/wiki/弁護士)
-- [追跡者](https://github.com/satokazoku/TownOfHost-Pko/wiki/追跡者)
-- [スクラッチャー](https://github.com/satokazoku/TownOfHost-Pko/wiki/スクラッチャー)
-- [決闘者](https://github.com/satokazoku/TownOfHost-Pko/wiki/決闘者)
-- [チャッター](https://github.com/satokazoku/TownOfHost-Pko/wiki/チャッター)
-- [キューピッド](https://github.com/satokazoku/TownOfHost-Pko/wiki/キューピッド)
-- 自殺志願者
-- [ゾンビ](https://github.com/satokazoku/TownOfHost-Pko/wiki/ゾンビ)
-- [ルーラー](https://github.com/satokazoku/TownOfHost-Pko/wiki/ルーラー)
-- [神](https://github.com/satokazoku/TownOfHost-Pko/wiki/神)
-- [陰陽師](https://github.com/satokazoku/TownOfHost-Pko/wiki/陰陽師)
-- [式神](https://github.com/satokazoku/TownOfHost-Pko/wiki/式神)
-- [フリーター](https://github.com/satokazoku/TownOfHost-Pko/wiki/フリーター)
-- [マグロ](https://github.com/satokazoku/TownOfHost-Pko/wiki/マグロ)
-- [スペランカー](https://github.com/satokazoku/TownOfHost-Pko/wiki/スペランカー)
-- [パブロフのオーナー](https://github.com/satokazoku/TownOfHost-Pko/wiki/パブロフのオーナー)
-- [パブロフの犬](https://github.com/satokazoku/TownOfHost-Pko/wiki/パブロフの犬)
-- [スタンドマスター](https://github.com/satokazoku/TownOfHost-Pko/wiki/スタンドマスター)
-- [スタンド](https://github.com/satokazoku/TownOfHost-Pko/wiki/スタンド)
-- [独裁者](https://github.com/satokazoku/TownOfHost-Pko/wiki/独裁者)
-- [バッドガール](https://github.com/satokazoku/TownOfHost-Pko/wiki/バットガール)
+- [波動砲ジャッカル](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E6%B3%A2%E5%8B%95%E7%A0%B2%E3%82%B8%E3%83%A3%E3%83%83%E3%82%AB%E3%83%AB)&[弾](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E5%BC%BE)
+- [ドールベトレイヤー](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%83%89%E3%83%BC%E3%83%AB%E3%83%99%E3%83%88%E3%83%AC%E3%82%A4%E3%83%A4%E3%83%BC)
+- [マーメイド](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%83%9E%E3%83%BC%E3%83%A1%E3%82%A4%E3%83%89)
+- [弁護士](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E5%BC%81%E8%AD%B7%E5%A3%AB)&[追跡者](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E8%BF%BD%E8%B7%A1%E8%80%85)
+- [チャッター](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%83%81%E3%83%A3%E3%83%83%E3%82%BF%E3%83%BC)
+- [キューピッド](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%82%AD%E3%83%A5%E3%83%BC%E3%83%94%E3%83%83%E3%83%89)
+- [狩人](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E7%8B%A9%E4%BA%BA)
+- [ドラキュラ](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%83%89%E3%83%A9%E3%82%AD%E3%83%A5%E3%83%A9)
+- [イーター](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%82%A4%E3%83%BC%E3%82%BF%E3%83%BC)
+- [フラスト](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%83%95%E3%83%A9%E3%82%B9%E3%83%88)
+- [自殺願望者](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E8%87%AA%E6%AE%BA%E9%A1%98%E6%9C%9B%E8%80%85)
+- [ゾンビ](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%82%BE%E3%83%B3%E3%83%93)
+- [アマテラス](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%82%A2%E3%83%9E%E3%83%86%E3%83%A9%E3%82%B9)
+- [スクラッチャー](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%82%B9%E3%82%AF%E3%83%A9%E3%83%83%E3%83%81%E3%83%A3%E3%83%BC)
+- [ルーラー](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%83%AB%E3%83%BC%E3%83%A9%E3%83%BC)
+- [ヴァニティ](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%83%B4%E3%82%A1%E3%83%8B%E3%83%86%E3%82%A3)
+- [陰陽師](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E9%99%B0%E9%99%BD%E5%B8%AB)&[式神](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E5%BC%8F%E7%A5%9E)
+- [マグロ](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%83%9E%E3%82%B0%E3%83%AD)
+- [スペランカー](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%82%B9%E3%83%9A%E3%83%A9%E3%83%B3%E3%82%AB%E3%83%BC)
+- [神](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E7%A5%9E)
+- [パブロフのオーナー](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%83%91%E3%83%96%E3%83%AD%E3%83%95%E3%81%AE%E3%82%AA%E3%83%BC%E3%83%8A%E3%83%BC)&[パブロフの犬](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%83%91%E3%83%96%E3%83%AD%E3%83%95%E3%81%AE%E7%8A%AC)
+- [スタンドマスター](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC)&[スタンド](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89)
+- [決闘者](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E6%B1%BA%E9%97%98%E8%80%85)
+- [独裁者](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E7%8B%AC%E8%A3%81%E8%80%85)
+- [バットガール](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%83%90%E3%83%83%E3%83%88%E3%82%AC%E3%83%BC%E3%83%AB)
+- [フリーター](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%83%95%E3%83%AA%E3%83%BC%E3%82%BF%E3%83%BC)
 
 ### TOH・TOHKの役職
 ※リンク先はTOH-KのWikiです
