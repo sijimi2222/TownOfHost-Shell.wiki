@@ -38,6 +38,15 @@ TOH-hmで追加された役職
 - [プロフェッショナル](https://github.com/rar006/TownOfHost-hamo/wiki/プロフェッショナル)
 - [サロゲート](https://github.com/rar006/TownOfHost-hamo/wiki/サロゲート)
 
+**TOH-Pkoで仕様が変更された役職**
+
+- [バイパー(Pko)](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%83%90%E3%82%A4%E3%83%91%E3%83%BC%28Pko%29)
+- [プロボーラー(Pko)](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%83%97%E3%83%AD%E3%83%9C%E3%83%BC%E3%83%A9%E3%83%BC%28Pko%29)
+- [ヴァンパイア(Pko)](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%83%B4%E3%82%A1%E3%83%B3%E3%83%91%E3%82%A4%E3%82%A2%28Pko%29)
+- [パペッティア(Pko)](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%83%91%E3%83%9A%E3%83%83%E3%83%86%E3%82%A3%E3%82%A2%28Pko%29)
+- [ウォーロック(Pko)](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AD%E3%83%83%E3%82%AF%28Pko%29)
+- [クイックキラー(Pko)](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%82%AF%E3%82%A4%E3%83%83%E3%82%AF%E3%82%AD%E3%83%A9%E3%83%BC%28Pko%29)
+
 ### TOH-Pkoの役職
 ※リンク先はTOH-PkoのWikiです
 
