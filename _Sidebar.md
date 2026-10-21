@@ -158,7 +158,6 @@ TOH-hmで追加された役職
 
 - [シェリフ(Pko)](https://github.com/satokazoku/TownOfHost-Pko/wiki/シェリフ%28Pko%29)
 - [パン屋(Pko)](https://github.com/satokazoku/TownOfHost-Pko/wiki/パン屋%28Pko%29)
-- [毒入りパン屋](https://github.com/satokazoku/TownOfHost-Pko/wiki/毒入りパン屋)
 - [トイレファン(Pko)](https://github.com/satokazoku/TownOfHost-Pko/wiki/トイレファン%28Pko%29)
 
 **TOH-Pkoの役職**
