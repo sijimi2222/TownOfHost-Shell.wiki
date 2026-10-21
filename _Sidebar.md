@@ -33,11 +33,16 @@
 
 ※リンク先はTOH-hmのWikiです
 
-- [悪役の狼](https://github.com/rar006/TownOfHost-hamo/wiki/悪役の狼)
-- [ブラックビジョナー](https://github.com/rar006/TownOfHost-hamo/wiki/ブラックビジョナー)
-- [イビルコマンダー](https://github.com/rar006/TownOfHost-hamo/wiki/イビルコマンダー)
-- [プロフェッショナル](https://github.com/rar006/TownOfHost-hamo/wiki/プロフェッショナル)
-- [サロゲート](https://github.com/rar006/TownOfHost-hamo/wiki/サロゲート)
+- [悪役の狼](https://github.com/rar006/TownOfHost-hamo/wiki/%E6%82%AA%E5%BD%B9%E3%81%AE%E7%8B%BC)
+- [ブラックビジョナー](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%83%96%E3%83%A9%E3%83%83%E3%82%AF%E3%83%93%E3%82%B8%E3%83%A7%E3%83%8A%E3%83%BC)
+- [イビルコマンダー](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%82%A4%E3%83%93%E3%83%AB%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%80%E3%83%BC)
+- [プロフェッショナル](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%83%97%E3%83%AD%E3%83%95%E3%82%A7%E3%83%83%E3%82%B7%E3%83%A7%E3%83%8A%E3%83%AB)
+- [サロゲート](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%82%B5%E3%83%AD%E3%82%B2%E3%83%BC%E3%83%88)
+- [トラウマ](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%83%88%E3%83%A9%E3%82%A6%E3%83%9E)
+- [ヴィラン](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%83%B4%E3%82%A3%E3%83%A9%E3%83%B3)
+- [孤独な狼](https://github.com/rar006/TownOfHost-hamo/wiki/%E5%AD%A4%E7%8B%AC%E3%81%AA%E7%8B%BC)
+- [クロックワーカー](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%82%AF%E3%83%AD%E3%83%83%E3%82%AF%E3%83%AF%E3%83%BC%E3%82%AB%E3%83%BC)
+- [アブダクター](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%82%A2%E3%83%96%E3%83%80%E3%82%AF%E3%82%BF%E3%83%BC)
 
 **TOH-Pkoで仕様が変更された役職**
 
