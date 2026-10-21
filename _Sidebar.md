@@ -162,6 +162,9 @@
 
 - [マッドカイザー](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%83%9E%E3%83%83%E3%83%89%E3%82%AB%E3%82%A4%E3%82%B6%E3%83%BC)
 - [マッドカウント](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%83%9E%E3%83%83%E3%83%89%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88)
+- [マッドインビジブル](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%83%9E%E3%83%83%E3%83%89%E3%82%A4%E3%83%B3%E3%83%93%E3%82%B8%E3%83%96%E3%83%AB)
+- [マッドマジック](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%83%9E%E3%83%83%E3%83%89%E3%83%9E%E3%82%B8%E3%83%83%E3%82%AF)
+- [マッドセンダー](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%83%9E%E3%83%83%E3%83%89%E3%82%BB%E3%83%B3%E3%83%80%E3%83%BC)
 
 #### TOH-Pkoの役職
 
@@ -222,14 +225,17 @@
 
 ※リンク先はTOH-hmのWikiです
 
-- [レジェンドスター](https://github.com/rar006/TownOfHost-hamo/wiki/レジェンドスター)
-- ノーチラス
-- 大統領
-- アルカナ
-- 守護者
-- アステル
-- タイプライター
-- リバーサル
+- [レジェンドスター](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%83%AC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%89%E3%82%B9%E3%82%BF%E3%83%BC)
+- [ノーチラス](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%83%8E%E3%83%BC%E3%83%81%E3%83%A9%E3%82%B9)
+- [大統領](https://github.com/rar006/TownOfHost-hamo/wiki/%E5%A4%A7%E7%B5%B1%E9%A0%98)
+- [アルカナ](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%82%A2%E3%83%AB%E3%82%AB%E3%83%8A)
+- [守護者](https://github.com/rar006/TownOfHost-hamo/wiki/%E5%AE%88%E8%AD%B7%E8%80%85)
+- [アステル](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%82%A2%E3%82%B9%E3%83%86%E3%83%AB)
+- [タイプライター](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%82%BF%E3%82%A4%E3%83%97%E3%83%A9%E3%82%A4%E3%82%BF%E3%83%BC)
+- [リバーサル](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%83%AA%E3%83%90%E3%83%BC%E3%82%B5%E3%83%AB)
+- [サーマウント](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%82%B5%E3%83%BC%E3%83%9E%E3%82%A6%E3%83%B3%E3%83%88)
+- [記憶復元者](https://github.com/rar006/TownOfHost-hamo/wiki/%E8%A8%98%E6%86%B6%E5%BE%A9%E5%85%83%E8%80%85)
+- [センダー](https://github.com/rar006/TownOfHost-hamo/wiki/%E3%82%BB%E3%83%B3%E3%83%80%E3%83%BC)
 
 **TOH-Pkoで仕様が変更された役職**
 
