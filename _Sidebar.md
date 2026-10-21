@@ -30,6 +30,7 @@
 - [気分屋](気分屋) (制作予定)
 
 **TOH-hmで追加された役職**
+
 ※リンク先はTOH-hmのWikiです
 
 - [悪役の狼](https://github.com/rar006/TownOfHost-hamo/wiki/悪役の狼)
