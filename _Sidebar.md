@@ -80,7 +80,7 @@
 - [ソウルバインダー](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%82%BD%E3%82%A6%E3%83%AB%E3%83%90%E3%82%A4%E3%83%B3%E3%83%80%E3%83%BC)&[ソウルスレイブ](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%82%BD%E3%82%A6%E3%83%AB%E3%82%B9%E3%83%AC%E3%82%A4%E3%83%96)
 - [プレデター](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%83%97%E3%83%AC%E3%83%87%E3%82%BF%E3%83%BC)
 
-**TOH・TOHKの役職**
+**AmongUsバニラ・TOH・TOHKの役職**
 
 ※TOH-KのWikiページへ移動します
 
