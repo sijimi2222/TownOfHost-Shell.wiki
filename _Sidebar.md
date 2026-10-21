@@ -84,7 +84,7 @@
 
 - シェイプシフター
 - [エイリアン](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%A8%E3%82%A4%E3%83%AA%E3%82%A2%E3%83%B3)<br>
-　┗ [ハイジャックエイリアン](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%8F%E3%82%A4%E3%82%B8%E3%83%A3%E3%83%83%E3%82%AF%E3%82%A8%E3%82%A4%E3%83%AA%E3%82%A2%E3%83%B3)
+┗ [ハイジャックエイリアン](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%8F%E3%82%A4%E3%82%B8%E3%83%A3%E3%83%83%E3%82%AF%E3%82%A8%E3%82%A4%E3%83%AA%E3%82%A2%E3%83%B3)
 - [ジャンパー](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%91%E3%83%BC)
 - [イビルハッカー](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%A4%E3%83%93%E3%83%AB%E3%83%8F%E3%83%83%E3%82%AB%E3%83%BC)
 - [イビルトラッカー](https://github.com/KYMario/TownOfHost-K/wiki/%E3%82%A4%E3%83%93%E3%83%AB%E3%83%88%E3%83%A9%E3%83%83%E3%82%AB%E3%83%BC)
