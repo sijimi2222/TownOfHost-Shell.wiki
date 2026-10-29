@@ -1,16 +1,18 @@
 # TownOfHost-Shell Wiki
 
 TownOfHost-Shell の公式Wikiです。
-![alt](https://cdn.discordapp.com/attachments/1413468354076868689/1552325183266881536/37_20260923232550.png?ex=6ab532fc&is=6ab3e17c&hm=2f9a845bc1684354a6cff93e1e17aee9f6458e5aef4e9ef2a5b1c579d7f568ee&)
+![alt](https://github.com/user-attachments/assets/9cfaddaf-b8c7-431d-94e3-55b71a10ad8f)
 
 ## TownOfHost-Shellについて
 TownOfHost-Shell は、TownOfHost-hamo をベースにした Among Us のHost-Only MODです。
+
+# 現在は開発が一時停止しています
 
 MODを導入していないVanillaプレイヤーも参加できます。
 
 ## 対応バージョン
 - Among Us: 2026.19.0
-- TownOfHost-Shell: v2.0.0
+- TownOfHost-Shell: v2.2.1β
 
 ## ページ一覧
 - [導入方法](導入方法)
