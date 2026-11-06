@@ -6,8 +6,6 @@ TownOfHost-Shell の公式Wikiです。
 ## TownOfHost-Shellについて
 TownOfHost-Shell は、TownOfHost-hamo をベースにした Among Us のHost-Only MODです。
 
-# 現在は開発が一時停止しています
-
 MODを導入していないVanillaプレイヤーも参加できます。
 
 ## 対応バージョン
